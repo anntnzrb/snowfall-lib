@@ -1,5 +1,17 @@
 # Snowfall Lib
 
+## Archived: no longer maintained
+
+Thank you to everyone who used this fork, reported issues, or contributed. Snowfall Lib
+served me well for a long time, and I kept this fork going when upstream updates slowed.
+
+I have since moved to [Clan](https://clan.lol/) in my
+[current configuration](https://github.com/anntnzrb/_nixrice), which better fits my needs.
+This fork is now archived and will receive no further updates or support.
+
+The code remains available for reference and forking. If you want to help maintain
+upstream Snowfall Lib, see the [call for maintainers](https://github.com/snowfallorg/lib/discussions/191).
+
 <p>
   <a href="https://nixos.wiki/wiki/Flakes" target="_blank"><img alt="Nix Flakes Ready" src="https://img.shields.io/static/v1?logo=nixos&logoColor=d8dee9&label=Nix%20Flakes&labelColor=5e81ac&message=Ready&color=d8dee9&style=for-the-badge"></a>
   <a href="https://nixos.org" target="_blank"><img alt="Linux Ready" src="https://img.shields.io/static/v1?logo=linux&logoColor=d8dee9&label=Linux&labelColor=5e81ac&message=Ready&color=d8dee9&style=for-the-badge"></a>
